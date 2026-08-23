@@ -35,7 +35,7 @@
 
 <div align="center">
 
-<img src="./assets/contributions.svg?v=8eb18a99774f" width="920" alt="usergrail GitHub contribution activity for the last year" />
+<img src="./assets/contributions.svg?v=3653a0ec6d50" width="920" alt="usergrail GitHub contribution activity for the last year" />
 
 </div>
 
