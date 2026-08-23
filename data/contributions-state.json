@@ -1,13 +1,14 @@
 {
   "schema_version": 1,
   "source": "https://github.com/users/usergrail/contributions",
-  "checked_at_utc": "2026-08-23T23:43:51+00:00",
+  "checked_at_utc": "2026-08-23T23:47:30+00:00",
   "calendar_start": "2025-08-24",
   "calendar_end": "2026-08-23",
   "displayed_days": 365,
   "total_contributions": 45,
   "active_days": 15,
   "svg_sha256": "3653a0ec6d50d0bf36de935e1dcc6d6508bc1fe3f24aa9a19b1ab33f38f8e5e7",
+  "display_asset": "assets/contributions-3653a0ec6d50.svg",
   "days": [
     {
       "date": "2025-08-24",
