@@ -2,19 +2,19 @@
 
 <img src="./assets/usergrail-wordmark-3d-v4.svg" width="840" alt="Rocking 3D ASCII usergrail wordmark" />
 
-<br><br>
+<br>
 
 <img src="./assets/hero-ascii-v6.svg" width="920" alt="Usergrail profile card with a typed ASCII portrait" />
 
-<br><br>
+<br>
 
 [`Portfolio`](https://usergrail.github.io/) · [`usergraildev@gmail.com`](mailto:usergraildev@gmail.com)
 
-<br><br>
+<br>
 
 <img src="./assets/stack.svg" height="38" alt="Rust, TypeScript, Lua, Python, Java, C++, Git, GitHub, Windows, Arch Linux, VS Code, and Node.js" />
 
-<br><br>
+<br>
 
 </div>
 
@@ -35,13 +35,13 @@
 </tr>
 </table>
 
-<br><br>
+<br>
 
 <div align="center">
 
-<img src="./assets/contributions-5e686dd4574a.svg" width="920" alt="usergrail GitHub contribution activity for the last year" />
+<img src="./assets/contributions-979b6e7fe65a.svg" width="920" alt="usergrail GitHub contribution activity for the last year" />
 
-<br><br>
+<br>
 
 </div>
 
